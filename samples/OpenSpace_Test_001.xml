@@ -1,0 +1,566 @@
+<?xml version='1.0' encoding='utf-8'?>
+<parking>
+  <space id="1" occupied="1">
+    <contour>
+      <point x="769" y="309" />
+      <point x="752" y="265" />
+      <point x="673" y="268" />
+      <point x="681" y="310" />
+    </contour>
+  </space>
+  <space id="2" occupied="1">
+    <contour>
+      <point x="864" y="308" />
+      <point x="839" y="262" />
+      <point x="753" y="264" />
+      <point x="771" y="308" />
+    </contour>
+  </space>
+  <space id="3" occupied="1">
+    <contour>
+      <point x="1001" y="262" />
+      <point x="1043" y="303" />
+      <point x="1129" y="301" />
+      <point x="1087" y="261" />
+    </contour>
+  </space>
+  <space id="4" occupied="1">
+    <contour>
+      <point x="1222" y="304" />
+      <point x="1172" y="260" />
+      <point x="1089" y="262" />
+      <point x="1129" y="303" />
+    </contour>
+  </space>
+  <space id="5" occupied="1">
+    <contour>
+      <point x="593" y="268" />
+      <point x="510" y="269" />
+      <point x="497" y="312" />
+      <point x="591" y="310" />
+    </contour>
+  </space>
+  <space id="6" occupied="1">
+    <contour>
+      <point x="405" y="315" />
+      <point x="427" y="268" />
+      <point x="341" y="269" />
+      <point x="312" y="315" />
+    </contour>
+  </space>
+  <space id="7" occupied="1">
+    <contour>
+      <point x="315" y="323" />
+      <point x="338" y="271" />
+      <point x="236" y="270" />
+      <point x="203" y="323" />
+    </contour>
+  </space>
+  <space id="8" occupied="1">
+    <contour>
+      <point x="324" y="484" />
+      <point x="455" y="478" />
+      <point x="477" y="391" />
+      <point x="358" y="393" />
+    </contour>
+  </space>
+  <space id="9" occupied="1">
+    <contour>
+      <point x="196" y="479" />
+      <point x="320" y="480" />
+      <point x="361" y="394" />
+      <point x="242" y="391" />
+    </contour>
+  </space>
+  <space id="10" occupied="1">
+    <contour>
+      <point x="63" y="486" />
+      <point x="196" y="485" />
+      <point x="238" y="392" />
+      <point x="131" y="391" />
+    </contour>
+  </space>
+  <space id="11" occupied="1">
+    <contour>
+      <point x="693" y="387" />
+      <point x="585" y="386" />
+      <point x="582" y="479" />
+      <point x="706" y="476" />
+    </contour>
+  </space>
+  <space id="12" occupied="1">
+    <contour>
+      <point x="709" y="472" />
+      <point x="833" y="471" />
+      <point x="799" y="382" />
+      <point x="694" y="384" />
+    </contour>
+  </space>
+  <space id="13" occupied="1">
+    <contour>
+      <point x="656" y="161" />
+      <point x="597" y="160" />
+      <point x="597" y="182" />
+      <point x="659" y="182" />
+    </contour>
+  </space>
+  <space id="14" occupied="1">
+    <contour>
+      <point x="878" y="215" />
+      <point x="908" y="253" />
+      <point x="985" y="252" />
+      <point x="955" y="213" />
+    </contour>
+  </space>
+  <space id="15" occupied="1">
+    <contour>
+      <point x="805" y="213" />
+      <point x="735" y="217" />
+      <point x="750" y="254" />
+      <point x="826" y="252" />
+    </contour>
+  </space>
+  <space id="16" occupied="1">
+    <contour>
+      <point x="1255" y="262" />
+      <point x="1180" y="264" />
+      <point x="1225" y="307" />
+      <point x="1280" y="305" />
+      <point x="1278" y="284" />
+    </contour>
+  </space>
+  <space id="17" occupied="1">
+    <contour>
+      <point x="1280" y="395" />
+      <point x="1262" y="382" />
+      <point x="1132" y="390" />
+      <point x="1213" y="468" />
+      <point x="1280" y="468" />
+    </contour>
+  </space>
+  <space id="18" occupied="1">
+    <contour>
+      <point x="1088" y="472" />
+      <point x="1037" y="385" />
+      <point x="918" y="386" />
+      <point x="964" y="472" />
+    </contour>
+  </space>
+  <space id="19" occupied="1">
+    <contour>
+      <point x="958" y="472" />
+      <point x="911" y="380" />
+      <point x="801" y="386" />
+      <point x="834" y="474" />
+    </contour>
+  </space>
+  <space id="20" occupied="1">
+    <contour>
+      <point x="596" y="182" />
+      <point x="596" y="160" />
+      <point x="541" y="160" />
+      <point x="535" y="182" />
+    </contour>
+  </space>
+  <space id="21" occupied="1">
+    <contour>
+      <point x="786" y="181" />
+      <point x="775" y="159" />
+      <point x="711" y="159" />
+      <point x="723" y="183" />
+    </contour>
+  </space>
+  <space id="22" occupied="1">
+    <contour>
+      <point x="830" y="158" />
+      <point x="847" y="180" />
+      <point x="915" y="177" />
+      <point x="899" y="155" />
+    </contour>
+  </space>
+  <space id="23" occupied="1">
+    <contour>
+      <point x="950" y="156" />
+      <point x="974" y="179" />
+      <point x="1036" y="180" />
+      <point x="1011" y="156" />
+    </contour>
+  </space>
+  <space id="24" occupied="1">
+    <contour>
+      <point x="713" y="516" />
+      <point x="738" y="640" />
+      <point x="896" y="635" />
+      <point x="849" y="513" />
+    </contour>
+  </space>
+  <space id="25" occupied="1">
+    <contour>
+      <point x="577" y="522" />
+      <point x="573" y="637" />
+      <point x="735" y="640" />
+      <point x="716" y="520" />
+    </contour>
+  </space>
+  <space id="26" occupied="1">
+    <contour>
+      <point x="439" y="522" />
+      <point x="389" y="640" />
+      <point x="573" y="637" />
+      <point x="577" y="522" />
+    </contour>
+  </space>
+  <space id="27" occupied="1">
+    <contour>
+      <point x="391" y="640" />
+      <point x="437" y="522" />
+      <point x="287" y="519" />
+      <point x="228" y="640" />
+    </contour>
+  </space>
+  <space id="28" occupied="1">
+    <contour>
+      <point x="992" y="518" />
+      <point x="854" y="519" />
+      <point x="898" y="637" />
+      <point x="1059" y="638" />
+    </contour>
+  </space>
+  <space id="29" occupied="1">
+    <contour>
+      <point x="1224" y="640" />
+      <point x="1132" y="511" />
+      <point x="999" y="518" />
+      <point x="1067" y="640" />
+    </contour>
+  </space>
+  <space id="30" occupied="1">
+    <contour>
+      <point x="1279" y="638" />
+      <point x="1279" y="509" />
+      <point x="1134" y="514" />
+      <point x="1225" y="639" />
+    </contour>
+  </space>
+  <space id="31" occupied="1">
+    <contour>
+      <point x="229" y="640" />
+      <point x="286" y="524" />
+      <point x="148" y="524" />
+      <point x="84" y="640" />
+    </contour>
+  </space>
+  <space id="32" occupied="1">
+    <contour>
+      <point x="83" y="640" />
+      <point x="146" y="522" />
+      <point x="0" y="523" />
+      <point x="0" y="640" />
+    </contour>
+  </space>
+  <space id="33" occupied="1">
+    <contour>
+      <point x="155" y="181" />
+      <point x="182" y="163" />
+      <point x="123" y="161" />
+      <point x="99" y="180" />
+    </contour>
+  </space>
+  <space id="34" occupied="1">
+    <contour>
+      <point x="91" y="181" />
+      <point x="113" y="156" />
+      <point x="53" y="155" />
+      <point x="23" y="179" />
+    </contour>
+  </space>
+  <space id="35" occupied="1">
+    <contour>
+      <point x="1014" y="156" />
+      <point x="1038" y="178" />
+      <point x="1098" y="176" />
+      <point x="1067" y="152" />
+    </contour>
+  </space>
+  <space id="36" occupied="1">
+    <contour>
+      <point x="1090" y="150" />
+      <point x="1120" y="180" />
+      <point x="1181" y="175" />
+      <point x="1164" y="148" />
+    </contour>
+  </space>
+  <space id="37" occupied="1">
+    <contour>
+      <point x="135" y="118" />
+      <point x="177" y="98" />
+      <point x="121" y="96" />
+      <point x="86" y="117" />
+    </contour>
+  </space>
+  <space id="38" occupied="1">
+    <contour>
+      <point x="1260" y="175" />
+      <point x="1232" y="141" />
+      <point x="1162" y="140" />
+      <point x="1183" y="176" />
+    </contour>
+  </space>
+  <space id="39" occupied="1">
+    <contour>
+      <point x="1280" y="139" />
+      <point x="1233" y="142" />
+      <point x="1267" y="173" />
+      <point x="1280" y="174" />
+    </contour>
+  </space>
+  <space id="40" occupied="1">
+    <contour>
+      <point x="1143" y="205" />
+      <point x="1193" y="239" />
+      <point x="1270" y="235" />
+      <point x="1234" y="199" />
+    </contour>
+  </space>
+  <space id="41" occupied="1">
+    <contour>
+      <point x="1280" y="190" />
+      <point x="1234" y="194" />
+      <point x="1278" y="241" />
+      <point x="1280" y="241" />
+    </contour>
+  </space>
+  <space id="42" occupied="0">
+    <contour>
+      <point x="481" y="388" />
+      <point x="450" y="487" />
+      <point x="579" y="487" />
+      <point x="583" y="387" />
+    </contour>
+  </space>
+  <space id="43" occupied="0">
+    <contour>
+      <point x="508" y="268" />
+      <point x="428" y="268" />
+      <point x="407" y="317" />
+      <point x="497" y="316" />
+    </contour>
+  </space>
+  <space id="44" occupied="0">
+    <contour>
+      <point x="591" y="268" />
+      <point x="589" y="316" />
+      <point x="677" y="312" />
+      <point x="673" y="268" />
+    </contour>
+  </space>
+  <space id="45" occupied="0">
+    <contour>
+      <point x="842" y="267" />
+      <point x="862" y="308" />
+      <point x="956" y="309" />
+      <point x="918" y="265" />
+    </contour>
+  </space>
+  <space id="46" occupied="0">
+    <contour>
+      <point x="918" y="264" />
+      <point x="954" y="311" />
+      <point x="1043" y="308" />
+      <point x="1003" y="264" />
+    </contour>
+  </space>
+  <space id="47" occupied="0">
+    <contour>
+      <point x="1087" y="474" />
+      <point x="1213" y="468" />
+      <point x="1133" y="388" />
+      <point x="1035" y="388" />
+    </contour>
+  </space>
+  <space id="48" occupied="0">
+    <contour>
+      <point x="1018" y="212" />
+      <point x="964" y="215" />
+      <point x="979" y="244" />
+      <point x="1057" y="244" />
+    </contour>
+  </space>
+  <space id="49" occupied="0">
+    <contour>
+      <point x="1093" y="214" />
+      <point x="1022" y="213" />
+      <point x="1058" y="244" />
+      <point x="1130" y="242" />
+    </contour>
+  </space>
+  <space id="50" occupied="0">
+    <contour>
+      <point x="594" y="217" />
+      <point x="592" y="250" />
+      <point x="667" y="248" />
+      <point x="665" y="214" />
+    </contour>
+  </space>
+  <space id="51" occupied="0">
+    <contour>
+      <point x="666" y="214" />
+      <point x="669" y="249" />
+      <point x="747" y="249" />
+      <point x="733" y="213" />
+    </contour>
+  </space>
+  <space id="52" occupied="0">
+    <contour>
+      <point x="593" y="218" />
+      <point x="522" y="220" />
+      <point x="517" y="250" />
+      <point x="591" y="248" />
+    </contour>
+  </space>
+  <space id="53" occupied="0">
+    <contour>
+      <point x="449" y="220" />
+      <point x="438" y="248" />
+      <point x="513" y="249" />
+      <point x="523" y="220" />
+    </contour>
+  </space>
+  <space id="54" occupied="0">
+    <contour>
+      <point x="453" y="219" />
+      <point x="385" y="219" />
+      <point x="368" y="249" />
+      <point x="436" y="249" />
+    </contour>
+  </space>
+  <space id="55" occupied="0">
+    <contour>
+      <point x="307" y="220" />
+      <point x="285" y="244" />
+      <point x="363" y="247" />
+      <point x="382" y="218" />
+    </contour>
+  </space>
+  <space id="56" occupied="0">
+    <contour>
+      <point x="813" y="214" />
+      <point x="830" y="251" />
+      <point x="901" y="249" />
+      <point x="878" y="214" />
+    </contour>
+  </space>
+  <space id="57" occupied="0">
+    <contour>
+      <point x="371" y="159" />
+      <point x="347" y="186" />
+      <point x="408" y="188" />
+      <point x="425" y="159" />
+    </contour>
+  </space>
+  <space id="58" occupied="0">
+    <contour>
+      <point x="426" y="162" />
+      <point x="406" y="189" />
+      <point x="468" y="188" />
+      <point x="480" y="161" />
+    </contour>
+  </space>
+  <space id="59" occupied="0">
+    <contour>
+      <point x="656" y="159" />
+      <point x="661" y="182" />
+      <point x="722" y="183" />
+      <point x="712" y="158" />
+    </contour>
+  </space>
+  <space id="60" occupied="0">
+    <contour>
+      <point x="775" y="159" />
+      <point x="787" y="180" />
+      <point x="846" y="180" />
+      <point x="828" y="158" />
+    </contour>
+  </space>
+  <space id="61" occupied="0">
+    <contour>
+      <point x="919" y="178" />
+      <point x="972" y="179" />
+      <point x="948" y="155" />
+      <point x="900" y="155" />
+    </contour>
+  </space>
+  <space id="62" occupied="0">
+    <contour>
+      <point x="1154" y="214" />
+      <point x="1095" y="214" />
+      <point x="1131" y="240" />
+      <point x="1192" y="241" />
+    </contour>
+  </space>
+  <space id="63" occupied="0">
+    <contour>
+      <point x="378" y="148" />
+      <point x="429" y="148" />
+      <point x="442" y="132" />
+      <point x="396" y="131" />
+    </contour>
+  </space>
+  <space id="64" occupied="0">
+    <contour>
+      <point x="432" y="148" />
+      <point x="485" y="149" />
+      <point x="494" y="134" />
+      <point x="443" y="131" />
+    </contour>
+  </space>
+  <space id="65" occupied="0">
+    <contour>
+      <point x="480" y="161" />
+      <point x="469" y="185" />
+      <point x="535" y="183" />
+      <point x="539" y="162" />
+    </contour>
+  </space>
+  <space id="66" occupied="0">
+    <contour>
+      <point x="494" y="134" />
+      <point x="486" y="148" />
+      <point x="541" y="150" />
+      <point x="546" y="135" />
+    </contour>
+  </space>
+  <space id="67" occupied="0">
+    <contour>
+      <point x="549" y="134" />
+      <point x="544" y="149" />
+      <point x="597" y="148" />
+      <point x="598" y="134" />
+    </contour>
+  </space>
+  <space id="68" occupied="0">
+    <contour>
+      <point x="598" y="134" />
+      <point x="598" y="148" />
+      <point x="652" y="149" />
+      <point x="651" y="133" />
+    </contour>
+  </space>
+  <space id="69" occupied="0">
+    <contour>
+      <point x="652" y="133" />
+      <point x="653" y="149" />
+      <point x="708" y="149" />
+      <point x="705" y="132" />
+    </contour>
+  </space>
+  <space id="70" occupied="0">
+    <contour>
+      <point x="0" y="178" />
+      <point x="21" y="179" />
+      <point x="39" y="163" />
+      <point x="2" y="163" />
+      <point x="0" y="166" />
+    </contour>
+  </space>
+</parking>

@@ -1,0 +1,4 @@
+Almeida, P. R. L., Oliveira, L. S., Silva Jr., E., Britto Jr., A. S., & Koerich, A. L. (2015). PKLot – A robust dataset for parking lot classification. Expert Systems with Applications, 42(11), 4937–4949. Dataset licence: CC BY 4.0. Official dataset: https://web.inf.ufpr.br/luizoliveira/research-interests/pklot/
+
+Open-Space Parking Occupancy Dataset (GitHub): https://github.com/bermalA/open-space-parking-dataset
+Used only for external testing; the included test subset contains 69 images and converted XML annotations.

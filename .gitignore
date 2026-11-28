@@ -1,0 +1,6 @@
+data/
+artifacts/
+models/*.pt
+__pycache__/
+.ipynb_checkpoints/
+.streamlit/secrets.toml
