@@ -110,20 +110,20 @@ st.markdown(f"""
   --ps-accent:{C['accent']}; --ps-accent-hover:{C['accent_hover']}; --ps-accent-soft:{C['accent_soft']};
   color-scheme:{'light' if theme_mode == 'Light' else 'dark'};
 }}
-html, body, [class*="css"] {{ font-family:'DM Sans',sans-serif; font-size:18px; }}
+html, body, [class*="css"] {{ font-family:'DM Sans',sans-serif; font-size:16px; }}
 .stApp, [data-testid="stAppViewContainer"] {{ background:var(--ps-bg); color:var(--ps-text); }}
 [data-testid="stHeader"] {{ background:transparent; }}
-.block-container {{ max-width:1480px; padding-top:2.25rem; padding-bottom:3.8rem; }}
+.block-container {{ max-width:1480px; padding-top:1.7rem; padding-bottom:2.8rem; }}
 [data-testid="stSidebar"] {{ background:{C['sidebar']}; border-right:1px solid {C['line']}; }}
-[data-testid="stSidebar"] {{ color:{C['sidebar_text']}; font-size:1.05rem; }}
+[data-testid="stSidebar"] {{ color:{C['sidebar_text']}; font-size:1rem; }}
 [data-testid="stSidebar"] [data-testid="stMarkdownContainer"] p,
 [data-testid="stSidebar"] [data-testid="stWidgetLabel"] p,
 [data-testid="stSidebar"] label,
 [data-testid="stSidebar"] [data-testid="stRadio"] p {{ color:{C['sidebar_text']} !important; }}
 [data-testid="stSidebar"] [data-testid="stCaptionContainer"] p {{ color:{C['sidebar_muted']} !important; }}
-.sidebar-brand {{ display:flex; align-items:center; gap:.8rem; padding:.35rem .1rem 1.05rem; }}
-.sidebar-mark {{ width:42px; height:42px; display:flex; align-items:center; justify-content:center; border-radius:13px; background:linear-gradient(140deg,{C['accent']},#F4A261); color:#fff; font-family:'Manrope',sans-serif; font-size:1.45rem; font-weight:800; box-shadow:0 6px 16px rgba(232,117,36,.22); }}
-.sidebar-name {{ color:{C['sidebar_text']}; font-family:'Manrope',sans-serif; font-size:1.28rem; font-weight:800; letter-spacing:-.04em; line-height:1.1; }}
+.sidebar-brand {{ display:flex; align-items:center; gap:.7rem; padding:.3rem .1rem .85rem; }}
+.sidebar-mark {{ width:38px; height:38px; display:flex; align-items:center; justify-content:center; border-radius:13px; background:linear-gradient(140deg,{C['accent']},#F4A261); color:#fff; font-family:'Manrope',sans-serif; font-size:1.3rem; font-weight:800; box-shadow:0 6px 16px rgba(232,117,36,.22); }}
+.sidebar-name {{ color:{C['sidebar_text']}; font-family:'Manrope',sans-serif; font-size:1.15rem; font-weight:800; letter-spacing:-.04em; line-height:1.1; }}
 .sidebar-tagline {{ color:{C['sidebar_muted']}; font-size:.72rem; font-weight:800; letter-spacing:.12em; margin-top:.25rem; }}
 .sidebar-section-label {{ color:{C['sidebar_muted']}; font-size:.74rem; font-weight:800; letter-spacing:.13em; margin:.25rem 0 .45rem; }}
 .sidebar-divider {{ height:1px; background:{C['line']}; margin:1.1rem 0; }}
@@ -135,25 +135,25 @@ html, body, [class*="css"] {{ font-family:'DM Sans',sans-serif; font-size:18px; 
 [data-testid="stSidebar"] [data-testid="stSelectbox"] > div > div {{ background:{C['surface']}; border:1px solid {C['line']}; border-radius:11px; }}
 [data-testid="stSidebar"] [data-testid="stSelectbox"] * {{ color:{C['text']} !important; }}
 h1,h2,h3,h4 {{ font-family:'Manrope','DM Sans',sans-serif; letter-spacing:-.035em; color:var(--ps-text); }}
-.hero {{ position:relative; isolation:isolate; overflow:hidden; padding:2.35rem 2.6rem; border-radius:26px; margin:.2rem 0 1.6rem; background:linear-gradient(115deg,{C['hero1']} 0%,{C['hero2']} 100%); border:1px solid rgba(232,117,36,.42); box-shadow:{C['card_shadow']}; }}
-.hero:after {{ content:"P"; position:absolute; z-index:-1; right:3.2rem; top:-4.7rem; font-family:'Manrope',sans-serif; font-size:18rem; font-weight:800; line-height:1; color:rgba(232,117,36,.105); pointer-events:none; }}
+.hero {{ position:relative; isolation:isolate; overflow:hidden; padding:1.9rem 2.2rem; border-radius:24px; margin:.2rem 0 1.35rem; background:linear-gradient(115deg,{C['hero1']} 0%,{C['hero2']} 100%); border:1px solid rgba(232,117,36,.42); box-shadow:{C['card_shadow']}; }}
+.hero:after {{ content:"P"; position:absolute; z-index:-1; right:3.2rem; top:-4.7rem; font-family:'Manrope',sans-serif; font-size:15rem; font-weight:800; line-height:1; color:rgba(232,117,36,.105); pointer-events:none; }}
 .hero-head {{ display:flex; align-items:center; gap:1rem; }}
-.hero-mark {{ flex:0 0 56px; width:56px; height:56px; display:flex; align-items:center; justify-content:center; background:linear-gradient(145deg,{C['accent']},#F4A261); color:#fff; border-radius:17px; font-family:'Manrope',sans-serif; font-size:2rem; font-weight:800; box-shadow:0 8px 22px rgba(232,117,36,.22); }}
+.hero-mark {{ flex:0 0 50px; width:50px; height:50px; display:flex; align-items:center; justify-content:center; background:linear-gradient(145deg,{C['accent']},#F4A261); color:#fff; border-radius:17px; font-family:'Manrope',sans-serif; font-size:1.75rem; font-weight:800; box-shadow:0 8px 22px rgba(232,117,36,.22); }}
 .hero-kicker {{ color:#FFE0BD; font-size:.78rem; font-weight:800; letter-spacing:.17em; text-transform:uppercase; margin-bottom:.3rem; }}
-.hero h1 {{ margin:0; font-family:'Manrope',sans-serif; font-size:clamp(2.4rem,3.6vw,3.4rem); font-weight:800; line-height:1.08; color:#F8FAFC !important; letter-spacing:-.055em; }}
-.hero p, .hero .hero-description {{ margin:1.05rem 0 0; max-width:900px; color:#F7F1E7 !important; -webkit-text-fill-color:#F7F1E7 !important; opacity:1 !important; font-size:1.3rem; line-height:1.65; font-weight:500; }}
+.hero h1 {{ margin:0; font-family:'Manrope',sans-serif; font-size:clamp(2.1rem,3.2vw,3rem); font-weight:800; line-height:1.08; color:#F8FAFC !important; letter-spacing:-.055em; }}
+.hero p, .hero .hero-description {{ margin:1.05rem 0 0; max-width:900px; color:#F7F1E7 !important; -webkit-text-fill-color:#F7F1E7 !important; opacity:1 !important; font-size:1.12rem; line-height:1.6; font-weight:500; }}
 .hero-pills {{ display:flex; gap:.6rem; flex-wrap:wrap; margin-top:1.2rem; }}
-.pill {{ display:inline-flex; align-items:center; padding:.48rem 1rem; border-radius:999px; background:rgba(232,117,36,.16); border:1px solid rgba(251,146,60,.48); color:#FFF0DE !important; font-size:1rem; font-weight:750; }}
-.section-intro {{ color:var(--ps-muted); font-size:1.2rem; margin-top:-.2rem; margin-bottom:1.4rem; line-height:1.7; }}
-.panel {{ background:var(--ps-surface); border:1px solid var(--ps-line); border-radius:20px; padding:1.9rem 2rem; box-shadow:{C['card_shadow']}; margin-bottom:.65rem; }}
-[data-testid="stHorizontalBlock"] {{ gap:1.9rem !important; }}
-[data-testid="stVerticalBlock"] {{ gap:1.45rem; }}
+.pill {{ display:inline-flex; align-items:center; padding:.42rem .85rem; border-radius:999px; background:rgba(232,117,36,.16); border:1px solid rgba(251,146,60,.48); color:#FFF0DE !important; font-size:.92rem; font-weight:750; }}
+.section-intro {{ color:var(--ps-muted); font-size:1.05rem; margin-top:-.2rem; margin-bottom:1.2rem; line-height:1.7; }}
+.panel {{ background:var(--ps-surface); border:1px solid var(--ps-line); border-radius:20px; padding:1.55rem 1.7rem; box-shadow:{C['card_shadow']}; margin-bottom:.65rem; }}
+[data-testid="stHorizontalBlock"] {{ gap:1.35rem !important; }}
+[data-testid="stVerticalBlock"] {{ gap:1.15rem; }}
 [data-testid="stTabs"] [data-baseweb="tab-list"] {{ gap:.55rem; border-bottom:1px solid var(--ps-line); padding-bottom:.15rem; }}
-[data-testid="stTabs"] button[role="tab"] {{ border-radius:12px 12px 0 0; padding:1rem 1.5rem; font-weight:750; font-size:1.15rem; color:var(--ps-muted) !important; }}
+[data-testid="stTabs"] button[role="tab"] {{ border-radius:12px 12px 0 0; padding:.75rem 1.1rem; font-weight:750; font-size:1rem; color:var(--ps-muted) !important; }}
 [data-testid="stTabs"] button[role="tab"][aria-selected="true"] {{ color:var(--ps-accent) !important; background:var(--ps-accent-soft); border-bottom:3px solid var(--ps-accent); }}
-[data-testid="stWidgetLabel"] p {{ color:var(--ps-text) !important; font-weight:700; font-size:1.15rem; }}
+[data-testid="stWidgetLabel"] p {{ color:var(--ps-text) !important; font-weight:700; font-size:1.02rem; }}
 [data-testid="stRadio"] > div {{ gap:.6rem; }}
-[data-testid="stRadio"] label {{ background:var(--ps-surface); border:1px solid var(--ps-line); padding:.62rem .85rem; border-radius:12px; }}
+[data-testid="stRadio"] label {{ background:var(--ps-surface); border:1px solid var(--ps-line); padding:.52rem .72rem; border-radius:12px; }}
 [data-testid="stRadio"] label p {{ color:var(--ps-text) !important; font-weight:650; }}
 [data-testid="stRadio"] label:has(input:checked) {{ background:var(--ps-accent-soft); border-color:var(--ps-accent); }}
 [data-testid="stRadio"] label:has(input:checked) p {{ color:var(--ps-accent) !important; }}
@@ -171,7 +171,7 @@ input::placeholder, textarea::placeholder {{ color:var(--ps-muted) !important; o
 
 [data-testid="stFileUploader"] {{ background:transparent; }}
 [data-testid="stFileUploader"] section,
-[data-testid="stFileUploaderDropzone"] {{ background:{C['surface2']} !important; border:1.5px dashed {C['line']} !important; border-radius:14px !important; padding:1rem !important; }}
+[data-testid="stFileUploaderDropzone"] {{ background:{C['surface2']} !important; border:1.5px dashed {C['line']} !important; border-radius:14px !important; padding:.8rem !important; }}
 [data-testid="stFileUploader"] section *,
 [data-testid="stFileUploaderDropzone"] * {{ color:{C['text']} !important; opacity:1 !important; }}
 [data-testid="stFileUploader"] small,
@@ -181,25 +181,25 @@ input::placeholder, textarea::placeholder {{ color:var(--ps-muted) !important; o
 [data-testid="stFileUploaderDropzone"] button {{ background:{C['accent']} !important; border:1px solid {C['accent']} !important; border-radius:9px !important; }}
 [data-testid="stFileUploader"] button *,
 [data-testid="stFileUploaderDropzone"] button * {{ color:#FFFFFF !important; font-weight:800 !important; }}
-[data-testid="stMetric"] {{ background:var(--ps-surface); border:1px solid var(--ps-line); border-radius:17px; padding:1rem 1.1rem; box-shadow:{C['card_shadow']}; }}
-[data-testid="stMetricLabel"] {{ color:var(--ps-muted) !important; font-size:1.1rem; }}
-[data-testid="stMetricValue"] {{ color:var(--ps-text) !important; font-family:'Manrope',sans-serif; font-weight:800; font-size:2.5rem; }}
+[data-testid="stMetric"] {{ background:var(--ps-surface); border:1px solid var(--ps-line); border-radius:17px; padding:.8rem .9rem; box-shadow:{C['card_shadow']}; }}
+[data-testid="stMetricLabel"] {{ color:var(--ps-muted) !important; font-size:1rem; }}
+[data-testid="stMetricValue"] {{ color:var(--ps-text) !important; font-family:'Manrope',sans-serif; font-weight:800; font-size:2.1rem; }}
 [data-testid="stDataFrame"],[data-testid="stTable"] {{ border:1px solid var(--ps-line); border-radius:14px; overflow:hidden; font-size:.94rem; }}
 [data-testid="stAlert"] {{ border-radius:14px; }}
-.stButton > button,.stDownloadButton > button {{ border:1px solid var(--ps-accent); border-radius:11px; background:var(--ps-accent); color:#fff !important; font-weight:800; min-height:3rem; padding:.6rem 1.1rem; font-size:1.05rem; transition:transform .15s ease,box-shadow .15s ease; }}
+.stButton > button,.stDownloadButton > button {{ border:1px solid var(--ps-accent); border-radius:11px; background:var(--ps-accent); color:#fff !important; font-weight:800; min-height:2.65rem; padding:.5rem .9rem; font-size:.95rem; transition:transform .15s ease,box-shadow .15s ease; }}
 .stButton > button:hover,.stDownloadButton > button:hover {{ border-color:var(--ps-accent-hover); background:var(--ps-accent-hover); box-shadow:0 8px 22px rgba(232,117,36,.2); transform:translateY(-1px); color:#fff !important; }}
 [data-testid="stExpander"] {{ border:1px solid var(--ps-line); border-radius:14px; background:var(--ps-surface); }}
-[data-testid="stImage"] img {{ border-radius:14px; border:1px solid var(--ps-line); }}
-[data-testid="stCaptionContainer"] p {{ color:var(--ps-muted) !important; font-size:1.05rem !important; line-height:1.55; }}
-[data-testid="stMarkdownContainer"] p,[data-testid="stMarkdownContainer"] li {{ color:var(--ps-text) !important; font-size:1.2rem; line-height:1.68; }}
-.hero p.hero-description {{ color:#F7F1E7 !important; -webkit-text-fill-color:#F7F1E7 !important; font-size:1.12rem !important; line-height:1.72 !important; }}
+[data-testid="stImage"] img {{ border-radius:14px; border:1px solid var(--ps-line); max-width:100%; height:auto; }}
+[data-testid="stCaptionContainer"] p {{ color:var(--ps-muted) !important; font-size:.92rem !important; line-height:1.5; }}
+[data-testid="stMarkdownContainer"] p,[data-testid="stMarkdownContainer"] li {{ color:var(--ps-text) !important; font-size:1.05rem; line-height:1.6; }}
+.hero p.hero-description {{ color:#F7F1E7 !important; -webkit-text-fill-color:#F7F1E7 !important; font-size:1.02rem !important; line-height:1.6 !important; }}
 .chart-heading {{
   display:flex;
   align-items:center;
   gap:.55rem;
   color:{C['text']} !important;
   font-family:'Manrope','DM Sans',sans-serif;
-  font-size:1.4rem;
+  font-size:1.2rem;
   line-height:1.35;
   font-weight:800;
   letter-spacing:-.02em;
@@ -224,19 +224,59 @@ input::placeholder, textarea::placeholder {{ color:var(--ps-muted) !important; o
 [data-testid="stPlotlyChart"] {{ margin:.1rem 0 1.1rem; }}
 hr {{ border-color:var(--ps-line); }}
 a {{ color:var(--ps-accent) !important; }}
-@media(max-width:800px) {{
-  .block-container {{ padding:1.1rem .8rem 2.5rem; }}
-  .hero {{ padding:1.45rem; border-radius:19px; }}
-  .hero-mark {{ width:46px; height:46px; flex-basis:46px; border-radius:13px; font-size:1.65rem; }}
-  .hero:after {{ right:.25rem; font-size:9rem; }}
-  [data-testid="stHorizontalBlock"] {{ gap:.7rem !important; }}
+/* Fluid sizing for desktop, tablet and phone screens */
+@media (min-width: 1500px) {{
+  .block-container {{ max-width:1560px; padding-left:3rem; padding-right:3rem; }}
 }}
+@media (max-width: 1100px) {{
+  .block-container {{ padding-left:1.5rem; padding-right:1.5rem; }}
+  .hero {{ padding:1.7rem 1.8rem; }}
+  [data-testid="stHorizontalBlock"] {{ gap:1rem !important; }}
+}}
+@media (max-width: 800px) {{
+  .block-container {{ padding:1.1rem .9rem 2.2rem; }}
+  .hero {{ padding:1.35rem; border-radius:19px; }}
+  .hero-mark {{ width:44px; height:44px; flex-basis:44px; border-radius:13px; font-size:1.5rem; }}
+  .hero h1 {{ font-size:clamp(1.9rem,6vw,2.5rem); }}
+  .hero p, .hero .hero-description {{ font-size:1rem !important; line-height:1.5 !important; }}
+  .hero-kicker {{ font-size:.68rem; letter-spacing:.12em; }}
+  .hero:after {{ right:.15rem; top:-1.5rem; font-size:8rem; }}
+  .pill {{ font-size:.82rem; padding:.35rem .7rem; }}
+  [data-testid="stHorizontalBlock"] {{ gap:.7rem !important; }}
+  [data-testid="stTabs"] [data-baseweb="tab-list"] {{ gap:.15rem; overflow-x:auto; }}
+  [data-testid="stTabs"] button[role="tab"] {{ padding:.65rem .75rem; font-size:.9rem; white-space:nowrap; }}
+  .panel {{ padding:1.15rem; border-radius:16px; }}
+  .chart-heading {{ font-size:1.05rem; }}
+  [data-testid="stMetricValue"] {{ font-size:1.8rem; }}
+  .stButton > button, .stDownloadButton > button {{ min-height:2.5rem; padding:.45rem .7rem; }}
+}}
+@media (max-width: 520px) {{
+  html, body, [class*="css"] {{ font-size:15px; }}
+  .block-container {{ padding:.8rem .65rem 1.8rem; }}
+  .hero {{ padding:1.05rem; margin-bottom:1rem; }}
+  .hero-head {{ gap:.65rem; }}
+  .hero-mark {{ width:38px; height:38px; flex-basis:38px; font-size:1.3rem; }}
+  .hero h1 {{ font-size:1.85rem; }}
+  .hero-kicker {{ font-size:.58rem; letter-spacing:.09em; }}
+  .hero-pills {{ gap:.4rem; margin-top:.85rem; }}
+  .pill {{ font-size:.74rem; padding:.3rem .55rem; }}
+  .section-intro {{ font-size:.95rem; line-height:1.5; }}
+  .panel {{ padding:.9rem; }}
+  [data-testid="stTabs"] button[role="tab"] {{ padding:.55rem .55rem; font-size:.82rem; }}
+  [data-testid="stWidgetLabel"] p {{ font-size:.92rem; }}
+  [data-testid="stCaptionContainer"] p {{ font-size:.85rem !important; }}
+  [data-testid="stHorizontalBlock"] {{ gap:.5rem !important; flex-wrap:wrap !important; }}
+  [data-testid="stHorizontalBlock"] > [data-testid="column"] {{ flex:1 1 calc(50% - .5rem) !important; min-width:calc(50% - .5rem) !important; }}
+  .chart-heading {{ font-size:1rem; }}
+  .takeaway {{ padding:1rem; font-size:.95rem; }}
+}}
+
 </style>
 """, unsafe_allow_html=True)
 
 
 def kpi(value, label):
-    return f'<div class="panel" style="text-align:center;min-height:140px;display:flex;flex-direction:column;justify-content:center"><div style="font-family:Manrope,sans-serif;font-size:2.7rem;font-weight:800;color:{C["accent"]};line-height:1.15">{value}</div><div style="color:{C["muted"]};font-size:1rem;text-transform:uppercase;letter-spacing:.08em;font-weight:800;margin-top:.55rem">{label}</div></div>'
+    return f'<div class="panel" style="text-align:center;min-height:140px;display:flex;flex-direction:column;justify-content:center"><div style="font-family:Manrope,sans-serif;font-size:2.25rem;font-weight:800;color:{C["accent"]};line-height:1.15">{value}</div><div style="color:{C["muted"]};font-size:1rem;text-transform:uppercase;letter-spacing:.08em;font-weight:800;margin-top:.55rem">{label}</div></div>'
 
 
 def parse_spaces(xml_bytes):
@@ -681,8 +721,8 @@ with tab_about:
 
     st.markdown("## The data")
     d1, d2 = st.columns(2)
-    d1.markdown(f'<div class="panel" style="min-height:190px"><div class="step-title">PKLOT · TRAINING AND TESTING</div><div style="font-size:2.6rem;font-weight:800;margin:.4rem 0">693,755</div><div style="color:{C["muted"]};font-size:1.15rem">labelled parking spaces from 3 cameras in sun, cloud and rain</div></div>', unsafe_allow_html=True)
-    d2.markdown(f'<div class="panel" style="min-height:190px"><div class="step-title">OPEN-SPACE · EXTRA TEST ONLY</div><div style="font-size:2.6rem;font-weight:800;margin:.4rem 0">5,236</div><div style="color:{C["muted"]};font-size:1.15rem">spaces in 69 images from a different dataset, never used for training</div></div>', unsafe_allow_html=True)
+    d1.markdown(f'<div class="panel" style="min-height:190px"><div class="step-title">PKLOT · TRAINING AND TESTING</div><div style="font-size:2.2rem;font-weight:800;margin:.4rem 0">693,755</div><div style="color:{C["muted"]};font-size:1.15rem">labelled parking spaces from 3 cameras in sun, cloud and rain</div></div>', unsafe_allow_html=True)
+    d2.markdown(f'<div class="panel" style="min-height:190px"><div class="step-title">OPEN-SPACE · EXTRA TEST ONLY</div><div style="font-size:2.2rem;font-weight:800;margin:.4rem 0">5,236</div><div style="color:{C["muted"]};font-size:1.15rem">spaces in 69 images from a different dataset, never used for training</div></div>', unsafe_allow_html=True)
 
     st.markdown("## Good to know")
     st.markdown("""
